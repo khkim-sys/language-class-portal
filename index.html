@@ -75,7 +75,7 @@
             <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-yellow-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
-            <span id="deadline-text">신청 기간: 12월 3일(목) ~ 12월 9일(수)</span>
+            <span id="deadline-text">신청 기간: 12월 4일(금) ~ 12월 10일(목)</span>
         </div>
 
         <!-- 버튼 영역 -->
@@ -103,13 +103,13 @@
 
     <script>
         // D-Day 계산 로직
-        // 신청 기간: 2026-12-03(목) ~ 2026-12-09(수)
-        const PERIOD_TEXT = '12월 3일(목) ~ 12월 9일(수)';
+        // 신청 기간: 2026-12-04(금) ~ 2026-12-10(목)
+        const PERIOD_TEXT = '12월 4일(금) ~ 12월 10일(목)';
 
         function calculateDDay() {
             const today = new Date();
             // 테스트용: const today = new Date('2026-12-05');
-            const targetDate = new Date(2026, 11, 9); // month는 0부터 시작 (11 = 12월)
+            const targetDate = new Date(2026, 11, 10); // month는 0부터 시작 (11 = 12월)
 
             today.setHours(0, 0, 0, 0);
             targetDate.setHours(0, 0, 0, 0);

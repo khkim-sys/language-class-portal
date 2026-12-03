@@ -120,9 +120,11 @@
             if (diffDays < 0) {
                 deadlineElement.innerText = "신청 기간이 마감되었습니다.";
             } else if (diffDays === 0) {
-                deadlineElement.innerText = `신청 기간: ${PERIOD_TEXT} · 오늘 마감!`;
+                deadlineElement.innerText = `신청 기간: ${PERIOD_TEXT}
+오늘 마감!`;
             } else {
-                deadlineElement.innerText = `신청 기간: ${PERIOD_TEXT} · 마감 ${diffDays}일 남음`;
+                deadlineElement.innerText = `신청 기간: ${PERIOD_TEXT}
+마감 ${diffDays}일 남음`;
             }
         }
 
